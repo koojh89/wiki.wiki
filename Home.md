@@ -1,6 +1,4 @@
-Welcome to the wiki wiki!
-
-personal wiki
+자료 정리를 위한 개인 위키입니다.
 
 ###### 개발
 * [개발 일지](devstory)
