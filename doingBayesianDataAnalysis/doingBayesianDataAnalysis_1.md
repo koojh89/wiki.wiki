@@ -1,19 +1,25 @@
-# Doing Bayesian Data Analysis : ch2
-Introductions : Models We Believe in
+# Credibility, Models, and Parameters
 
+two foundational ideas
+- bayesian inference is reallocation of credibility across possibilities
+- possibilities, over which we allocate credibility, are parameter values in meaningful mathematical models
+
+## bayesian inference is reallocation of credibility across possibilities
+믿음을 계속해서 수정해나가는 것. 새로운 증거를 수집해 믿음을 수정해나간다. 베이지안의 핵심이다.
+예를 들어 셜록홈즈가 추론을 하면서 4가지의 경우의 수 중 하나하나 가능성을 제거해가며 믿음을 갱신하는 것 생각해보길. 처음엔 말도안되는 것처럼 보여도 결국엔 그것 하나만 남지.
+물론, 현실에선 위와 같이 제거하는건 힘들지. 모든 증가는 불확실성(randomness)로 가득 차 있으니. 그러니까 데이터(증거)를 모아서 점진적으로 어떤 가능한 결과에 대한 믿음(확률)을 수정해 나가는 것!
+> 사람이 사고하는 방식이랑 매우 비슷하다
+
+데이터가 관측되면, 믿음은 수정된다. 결국 베이지안 분석은 논리적으로 일관서있고 간결한 방식으로, 믿음에 대학 확률을 재할당해나가는 수학적 방법이다.
 
 ## Prior and Posterior Beliefs
-
- 동전이 있다고 하자. 공정하다면? 앞이 나올 확률은? 0.5다. 그런데 이게 조선시대에 만들어진 동전이라고 해봐. 한쪽이 나올 확률이 더 높을 수 있다. 이를테면 앞0.2, 뒤 0.8같이. 
-
+a 동전이 있다고 하자. 공정하다면? 앞이 나올 확률은? 0.5다. 그런데 이게 조선시대에 만들어진 동전이라고 해봐. 한쪽이 나올 확률이 더 높을 수 있다. 이를테면 앞0.2, 뒤 0.8같이. 
 처음엔 0.5로 잡고 시작했는데(prior) 나중에 알고보니 조선시대 동전이라 자신의 믿음을 수정하다보면 새로운 확률이 나오지(posterir). 단순히 시점을 기준으로 나누면 안됨. 이게 오해하기 쉬운 부분임.
-
 prior is simply the distribution of beliefs we hold by **excluding** a particular set of data, Despite this misleading temporal connotation, the terms "prior" and "posterior" are firmly entrenched in the literature, so we'll use them too.
 
 두 믿음은 시간상 성후 관계가 없어. prior는 특정 데이터들을 제외한 상태의 믿음을 말하지. 반대로, posteriror는 특정 데이터들을 포함한 상태에서 믿음에 대한 분포임.
 
 ## Three goals for inference from data
-
 데이터를 갖고 하려는 일엔 세 가지가 있어. 봅시다.
 
 - Estimation of Parameter Values
